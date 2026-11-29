@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="慢行者是一年期文字變現陪跑計畫，陪已經有商品或服務的生意人，用文字建立個人品牌、獲取客戶及提高成交機會。">
+<meta property="og:title" content="慢行者｜用文字經營自己的生意">
+<meta property="og:image" content="https://lamasonic2020-cloud.github.io/slowwalker/logo.jpg">
+<title>慢行者｜用文字經營自己的生意</title>
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;800&family=Noto+Serif+TC:wght@700;900&display=swap">
+<style>
+  :root {
+    color-scheme: dark;
+    --black: #000;
+    --bg: #060a07;
+    --band: #0a130e;
+    --panel: #101e15;
+    --line: #294636;
+    --muted: #b4c8b9;
+    --ink: #f2f7ef;
+    --accent: #80e6a2;
+    --sans: "Noto Sans TC", system-ui, sans-serif;
+    --serif: "Noto Serif TC", "Songti TC", "PMingLiU", serif;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 1rem/1.75 var(--sans);
+    overflow-wrap: anywhere;
+  }
+  body:has(dialog[open]) { overflow: hidden; }
+  h1, h2, h3, p, ol, ul, figure { margin: 0; }
+  h1, h2 { font-family: var(--serif); font-weight: 900; line-height: 1.33; }
+  h2 { font-size: clamp(1.7rem, 4.5vw, 3rem); }
+  h3 { font-size: 1.25rem; line-height: 1.45; }
+  p + p { margin-top: .75rem; }
+  img { display: block; max-width: 100%; height: auto; }
+  a { color: var(--accent); text-underline-offset: .18em; }
+  a:hover { color: #b6f5c8; }
+  button { color: inherit; font: inherit; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+  .wrap { width: min(72rem, 100% - 2 * clamp(1.125rem, 4.5vw, 3rem)); margin-inline: auto; }
+  .narrow { max-width: 52rem; }
+  .band { padding-block: clamp(3.25rem, 8vw, 6.25rem); border-top: 1px solid var(--line); }
+  .band-alt { background: var(--band); }
+  .muted, .lead, .card p { color: var(--muted); }
+  .lead { margin-top: .85rem; font-size: clamp(1rem, 1.7vw, 1.125rem); }
+  .section-head { margin-bottom: clamp(1.5rem, 4vw, 2.4rem); max-width: 48rem; }
+  .label {
+    display: block;
+    margin-bottom: .6rem;
+    color: var(--accent);
+    font-size: .875rem;
+    font-weight: 700;
+    letter-spacing: .1em;
+  }
+  .skip {
+    position: fixed;
+    top: .5rem;
+    left: .75rem;
+    z-index: 10;
+    padding: .5rem 1rem;
+    background: var(--black);
+    transform: translateY(-150%);
+  }
+  .skip:focus { transform: translateY(0); }
+  .promo { border-bottom: 1px solid var(--line); background: #122c1c; }
+  .promo .wrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .2rem 1.25rem;
+    align-items: center;
+    justify-content: center;
+    padding-block: .4rem;
+    font-size: .875rem;
+    color: #d9f3e0;
+  }
+  .promo-count { color: var(--accent); font-variant-numeric: tabular-nums; font-weight: 700; }
+  .promo a { display: inline-flex; align-items: center; min-height: 2.75rem; font-weight: 700; }
+  .hero { background: var(--black); }
+  .hero-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-block: .65rem;
+    border-bottom: 1px solid var(--line);
+  }
+  .brand { font-family: var(--serif); font-size: 1.5rem; font-weight: 900; letter-spacing: .08em; }
+  .nav { display: flex; align-items: center; gap: clamp(1rem, 3vw, 2rem); }
+  .nav a { display: inline-flex; align-items: center; min-height: 2.75rem; color: var(--muted); font-size: .94rem; text-decoration: none; }
+  .nav a:hover { color: var(--accent); text-decoration: underline; }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.18fr) minmax(0, 1fr);
+    align-items: center;
+    gap: clamp(1.25rem, 4vw, 4rem);
+    padding-block: clamp(3.75rem, 8.5vw, 7.75rem);
+  }
+  .tagline { color: var(--accent); font-size: 1rem; font-weight: 600; letter-spacing: .05em; }
+  h1 { margin-block: .75rem 1.15rem; font-size: clamp(1.5rem, 4.65vw, 4rem); letter-spacing: -.035em; }
+  .hero-title-accent { color: var(--accent); }
+  .hero-copy { max-width: 36rem; color: var(--muted); }
+  .hero-copy strong { color: var(--ink); font-size: clamp(1rem, 1.8vw, 1.25rem); }
+  .hero-logo { width: 100%; max-width: 31rem; margin-inline: auto; }
+  .button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 3.15rem;
+    padding: .65rem 1.25rem;
+    border: 1px solid var(--accent);
+    border-radius: .375rem;
+    background: var(--accent);
+    color: #061a0d;
+    text-align: center;
+    text-decoration: none;
+    font-weight: 800;
+  }
+  .button:hover { color: #061a0d; background: #b6f5c8; border-color: #b6f5c8; }
+  .button-secondary { color: var(--accent); background: transparent; }
+  .button-secondary:hover { color: var(--ink); background: #163322; border-color: var(--accent); }
+  .section-action { margin-top: 1.6rem; }
+  .split {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: clamp(1.25rem, 5vw, 4rem);
+    align-items: start;
+  }
+  .pain-intro { margin-bottom: .85rem; }
+  .pain-list { padding: clamp(1.125rem, 3vw, 2rem); border: 1px solid var(--line); background: var(--panel); border-radius: .6rem; }
+  .pain-list ul { list-style: none; padding: 0; margin-top: .4rem; }
+  .pain-list li { padding-block: .6rem; border-bottom: 1px solid var(--line); color: var(--muted); }
+  .pain-list li:last-child { border-bottom: 0; padding-bottom: 0; }
+  .video { background: var(--black); }
+  .video iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 1px solid var(--line); border-radius: .6rem; }
+  .video-link { display: inline-flex; align-items: center; min-height: 2.75rem; margin-top: .35rem; }
+  .grid { display: grid; gap: .85rem; }
+  .grid-two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .grid-three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .grid-four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .card {
+    min-width: 0;
+    padding: clamp(1.125rem, 2.5vw, 1.6rem);
+    border: 1px solid var(--line);
+    background: var(--panel);
+    border-radius: .6rem;
+  }
+  .card h3 + p, .card h3 + ul { margin-top: .55rem; }
+  .card ul { padding-left: 1.2rem; color: var(--muted); }
+  .card li + li { margin-top: .35rem; }
+  .card li::marker { color: var(--accent); }
+  .stage-list, .course-list { list-style: none; padding: 0; }
+  .step-number { color: var(--accent); display: block; margin-bottom: .55rem; font-family: var(--serif); font-size: 1.45rem; }
+  .reuse {
+    margin-top: 1rem;
+    padding: clamp(1.125rem, 3vw, 1.75rem);
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--accent);
+    border-radius: .375rem;
+    background: #0e1a12;
+  }
+  .reuse-flow { display: flex; align-items: center; flex-wrap: wrap; gap: .5rem 1rem; }
+  .reuse-arrow { color: var(--accent); font-size: 1.3rem; }
+  .channels { display: flex; flex-wrap: wrap; gap: .35rem .5rem; list-style: none; padding: 0; }
+  .channels li { border: 1px solid var(--line); padding: .125rem .6rem; border-radius: .25rem; }
+  .disclosure { margin-top: 1rem; color: var(--muted); font-size: .94rem; }
+  .proof-secondary, .course-extras { margin-top: .85rem; }
+  .proof {
+    display: block;
+    width: 100%;
+    padding: 0;
+    overflow: hidden;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: .6rem;
+    text-align: left;
+    cursor: zoom-in;
+  }
+  .proof:hover { border-color: var(--accent); }
+  .proof img { width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: #000; }
+  .proof span { display: block; padding: .65rem 1rem; font-weight: 700; }
+  dialog {
+    max-width: calc(100% - 1.5rem);
+    max-height: calc(100% - 1.5rem);
+    width: max-content;
+    padding: 3.25rem .5rem .5rem;
+    overflow: auto;
+    background: #09110c;
+    border: 1px solid var(--line);
+    border-radius: .6rem;
+  }
+  dialog img { width: auto; height: auto; max-width: min(100%, 80rem); max-height: calc(100svh - 6rem); object-fit: contain; }
+  dialog::backdrop { background: rgb(0 0 0 / .86); }
+  .proof-close {
+    position: absolute;
+    top: .25rem;
+    right: .375rem;
+    min-width: 4rem;
+    min-height: 2.75rem;
+    border: 1px solid var(--line);
+    border-radius: .375rem;
+    background: var(--panel);
+    cursor: pointer;
+  }
+  .proof-close:hover { border-color: var(--accent); }
+  .proof-full { position: absolute; top: .25rem; left: .65rem; display: inline-flex; align-items: center; min-height: 2.75rem; }
+  .course-list .card { background: transparent; }
+  .mentor-name { font-family: var(--serif); font-size: 1.75rem; }
+  .price-panel { margin-top: 1rem; }
+  .card .price { color: var(--ink); font-size: clamp(2rem, 6vw, 3.6rem); line-height: 1.15; font-weight: 800; }
+  .price small { font-size: 1rem; font-weight: 700; }
+  .price-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: .35rem 1rem; }
+  .price-note { color: var(--muted); }
+  .faq { border-top: 1px solid var(--line); }
+  details { border-bottom: 1px solid var(--line); }
+  summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: .9rem;
+    min-height: 2.75rem;
+    padding: .85rem .15rem;
+    cursor: pointer;
+    font-weight: 700;
+    list-style: none;
+  }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: ""; flex: none; width: .55em; height: .55em; margin-right: .35rem; border-right: 2px solid var(--accent); border-bottom: 2px solid var(--accent); transform: rotate(45deg); }
+  details[open] summary::after { transform: rotate(225deg); }
+  details p { margin: 0 1.5rem 1rem .15rem; color: var(--muted); }
+  .join { background: #08110b; }
+  .join-card { padding: clamp(1.125rem, 5vw, 3.5rem); }
+  .countdown { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .4rem; max-width: 22rem; margin-block: 1rem; }
+  .countdown div { padding: .35rem .15rem; text-align: center; border: 1px solid var(--line); border-radius: .25rem; background: var(--band); }
+  .countdown b { display: block; color: var(--accent); font-size: 1.45rem; line-height: 1.35; font-variant-numeric: tabular-nums; }
+  .countdown span { color: var(--muted); font-size: .875rem; }
+  .join-actions { display: flex; flex-wrap: wrap; gap: .65rem; margin-block: 1rem .6rem; }
+  footer { border-top: 1px solid var(--line); padding-block: 1.3rem; color: var(--muted); }
+  @media (max-width: 54rem) {
+    .grid-four { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .stage-list.grid-three, .proof-secondary { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 42rem) {
+    .hero-grid { grid-template-columns: minmax(0, 1fr); padding-block: 2.5rem 1.9rem; }
+    h1 { font-size: clamp(1.5rem, 7.4vw, 3rem); }
+    .hero-logo { width: min(100%, 15rem); }
+    .split, .grid-two, .grid-three, .grid-four, .stage-list.grid-three, .proof-secondary { grid-template-columns: minmax(0, 1fr); }
+    .proof span { padding: .55rem .75rem; }
+    .join-actions a { width: 100%; }
+    .brand { font-size: 1.2rem; }
+    .nav { gap: .75rem; }
+    .nav a { font-size: .875rem; }
+  }
+  @media (max-width: 26rem) {
+    .promo .wrap { gap: 0 .75rem; }
+    .promo-date { flex-basis: 100%; text-align: center; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#content">跳到主要內容</a>
+<div class="promo" data-promo hidden>
+  <div class="wrap">
+    <span class="promo-date">黑五優惠 US$1,200／年 · 11/30 23:59 截止</span>
+    <span class="promo-count" data-countdown-mini>計算剩餘時間</span>
+    <a href="#join">查看黑五優惠</a>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="wrap hero-bar">
+    <p class="brand">慢行者</p>
+    <nav class="nav" aria-label="頁面導覽">
+      <a href="#method">方法</a>
+      <a href="#courses">課程</a>
+      <a href="#join">報名</a>
+    </nav>
+  </div>
+</header>
+
+<main id="content" tabindex="-1">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="tagline">打字很慢，但可以走得很遠</p>
+        <h1 id="hero-title">不用每天拍影片<br>也能靠文字經營品牌<br><span class="hero-title-accent">讓更多客戶主動找你</span></h1>
+        <div class="hero-copy">
+          <p><strong>專為已經有商品的生意人打造的一年期文字變現陪跑計畫</strong></p>
+          <p>從社群貼文、商品銷售文案到私訊成交，學會用文字經營自己的生意</p>
+        </div>
+        <a class="button section-action" href="#join">查看一年陪跑方案</a>
+      </div>
+      <img class="hero-logo" src="logo.jpg" alt="慢行者品牌標誌 Slow" width="960" height="880" fetchpriority="high">
+    </div>
+  </section>
+
+  <section class="band band-alt" aria-labelledby="pain-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="pain-title">你是來做生意的，怎麼最後變成每天都在做影片？</h2>
+      </div>
+      <div class="split">
+        <div class="pain-list">
+          <p class="pain-intro muted">明明已經有自己的商品，也有能力幫客戶解決問題。</p>
+          <strong>卻每天要煩惱</strong>
+          <ul>
+            <li>今天到底要發什麼內容</li>
+            <li>拍一支影片就要花好幾個小時</li>
+            <li>發了很多貼文卻沒人詢問</li>
+            <li>客戶私訊問完價格就消失</li>
+            <li>商品明明很好，卻不知道怎麼賣</li>
+          </ul>
+        </div>
+        <div>
+          <p class="muted">我們希望你可以透過文字，把自己的專業、故事與價值觀講清楚。</p>
+          <p class="muted">讓更多人認識你、信任你，也知道為什麼要購買你的商品。</p>
+          <p><strong>把更多時間留給你真正擅長的事情。</strong></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band video" id="vsl" aria-labelledby="video-title">
+    <div class="wrap narrow">
+      <div class="section-head">
+        <h2 id="video-title">慢行者在做什麼</h2>
+      </div>
+      <iframe src="https://www.youtube-nocookie.com/embed/-iciqxkfPyE?rel=0&amp;playsinline=1" title="慢行者介紹影片" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
+      <a class="video-link" href="https://www.youtube.com/watch?v=-iciqxkfPyE">在 YouTube 觀看介紹影片</a>
+    </div>
+  </section>
+
+  <section class="band band-alt" id="method" aria-labelledby="method-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="method-title">做生意的每個環節，都需要文字</h2>
+      </div>
+      <ol class="grid grid-four stage-list">
+        <li class="card"><span class="step-number" aria-hidden="true">01</span><h3>吸引客戶</h3><p>學會 Threads、Facebook、IG 輪播貼文的文案寫法，讓更多潛在客戶認識你。</p></li>
+        <li class="card"><span class="step-number" aria-hidden="true">02</span><h3>建立信任</h3><p>把你的人生經歷寫成故事，分享專業知識及價值觀，讓客戶理解你的專業與特色。</p></li>
+        <li class="card"><span class="step-number" aria-hidden="true">03</span><h3>創造購買理由</h3><p>學會介紹自己的主打商品，調整銷售文案與 Offer，讓客戶知道購買後可以得到什麼。</p></li>
+        <li class="card"><span class="step-number" aria-hidden="true">04</span><h3>私訊成交</h3><p>練習用文字和客戶對話、了解需求、處理疑慮，提高成交機會。</p></li>
+      </ol>
+      <div class="reuse">
+        <div class="reuse-flow">
+          <h3>一篇核心文章</h3><span class="reuse-arrow" aria-hidden="true">→</span>
+          <ul class="channels" aria-label="可延伸的內容">
+            <li>Threads</li><li>Facebook</li><li>IG 輪播</li><li>Reels 影片腳本</li>
+          </ul>
+        </div>
+        <p class="lead">先把一個主題寫清楚，再依各平台調整篇幅和形式。想拍影片時，文章也能改成腳本，減少每次從頭製作的時間。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="results" aria-labelledby="results-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="results-title">學員用文字做出的成果</h2>
+        <p class="lead">點選見證可以放大圖片。</p>
+      </div>
+      <div class="grid grid-two" aria-label="優先展示的學員見證">
+        <button class="proof" type="button" aria-haspopup="dialog"><img src="testimonials/6.jpg" alt="" loading="lazy" decoding="async" width="1920" height="1080"><span>一篇文章成交 10 萬</span></button>
+        <button class="proof" type="button" aria-haspopup="dialog"><img src="testimonials/1.jpg" alt="" loading="lazy" decoding="async" width="1920" height="1080"><span>透過 Skool 文章變現 2.5 萬</span></button>
+        <button class="proof" type="button" aria-haspopup="dialog"><img src="testimonials/4.jpg" alt="" loading="lazy" decoding="async" width="1920" height="1080"><span>透過文字獲取 100 個名單</span></button>
+        <button class="proof" type="button" aria-haspopup="dialog"><img src="testimonials/2.jpg" alt="" loading="lazy" decoding="async" width="1920" height="1080"><span>限動文字成交五位數</span></button>
+      </div>
+      <div class="grid grid-three proof-secondary" aria-label="其他學員見證">
+        <button class="proof" type="button" aria-haspopup="dialog"><img src="testimonials/3.jpg" alt="" loading="lazy" decoding="async" width="1920" height="1080"><span>經營三天破百萬流量</span></button>
+        <button class="proof" type="button" aria-haspopup="dialog"><img src="testimonials/7.jpg" alt="" loading="lazy" decoding="async" width="1920" height="1080"><span>一篇長文換到的名單</span></button>
+        <button class="proof" type="button" aria-haspopup="dialog"><img src="testimonials/5.jpg" alt="" loading="lazy" decoding="async" width="1920" height="1080"><span>從 Threads 文章轉換到 Skool</span></button>
+      </div>
+      <p class="disclosure">以上為個別案例，實際成果取決於商品、受眾及執行情況。</p>
+      <a class="button button-secondary section-action" href="#join">查看一年陪跑方案</a>
+      <dialog id="proof-viewer" aria-label="學員見證放大檢視">
+        <a class="proof-full" href="" target="_blank" rel="noopener">開啟原圖</a>
+        <button class="proof-close" type="button" autofocus>關閉</button>
+        <img alt="">
+      </dialog>
+    </div>
+  </section>
+
+  <section class="band band-alt" id="path" aria-labelledby="path-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="path-title">從寫內容到成交，分三個階段練習</h2>
+        <p class="lead">帶著你手上的商品開始寫。只要內容能接到商品，就可以開始累積詢問、練習成交。</p>
+      </div>
+      <ol class="grid grid-three stage-list">
+        <li class="card">
+          <span class="label">第一階段</span><h3>學會寫出客戶想看的內容</h3>
+          <ul><li>找到目標客戶</li><li>建立個人品牌內容方向</li><li>練習故事與專業文案</li><li>學會跨平台文字創作</li></ul>
+        </li>
+        <li class="card">
+          <span class="label">第二階段</span><h3>讓內容帶來客戶</h3>
+          <ul><li>將內容與主打商品連結</li><li>建立讀者到客戶的引流路徑</li><li>優化商品的文字表達</li><li>建立信任與購買理由</li></ul>
+        </li>
+        <li class="card">
+          <span class="label">第三階段</span><h3>持續優化成交能力</h3>
+          <ul><li>分析實際私訊對話</li><li>調整銷售文案</li><li>透過團體 QA 解決問題</li><li>持續改善文字獲客與成交方式</li></ul>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="band" id="year" aria-labelledby="year-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="year-title">接下來一年，我們會陪你把文字用在自己的生意上</h2>
+      </div>
+      <div class="grid grid-three">
+        <div class="card"><h3>完整文字課程</h3><p>練習 Threads、Facebook、IG 輪播及長文寫作，也學會把文章延伸成影片腳本。</p></div>
+        <div class="card"><h3>文案修改與回饋</h3><p>把實際寫好的文案貼到社群作業區，取得輕量修改建議，了解哪些地方可以寫得更清楚。</p></div>
+        <div class="card"><h3>主打商品銷售方案優化</h3><p>針對你現有的主打商品，提供銷售文案、價值表達與 Offer 的調整方向。回饋聚焦於現有商品的銷售表達。</p></div>
+        <div class="card"><h3>私訊成交分析</h3><p>把實際對話中的姓名、帳號等識別資訊移除後，帶到團體 QA 討論怎麼回覆、處理疑慮及提高成交機會。</p></div>
+        <div class="card"><h3>每兩週一次團體 QA</h3><p>帶著你在內容創作、文字獲客和成交時遇到的具體問題來討論。</p></div>
+        <div class="card"><h3>每月一次主題直播課</h3><p>第 2 個月起，每月聚焦一個文字創作或商業應用主題。</p></div>
+      </div>
+      <div class="reuse">
+        <h3>前四週，每週一次直播帶寫</h3>
+        <p class="lead">駿搭配當週單元直播帶做。社群有每週寫作題目與作業區，同學可以互相留言。教室也保留 AI 資源庫、模板、品牌定位與故事課程。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band band-alt" id="courses" aria-labelledby="courses-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="courses-title">教室裡有什麼</h2>
+        <p class="lead">從找題目、寫第一篇長文，一路練到讓讀者知道怎麼找你、怎麼購買。</p>
+      </div>
+      <ol class="grid grid-two course-list">
+        <li class="card"><h3>開始這裡</h3><p>看懂前四週會做什麼、作業貼哪裡，以及怎麼取得回饋。</p></li>
+        <li class="card"><h3>找到你的客戶和第一個題目</h3><p>從現有商品和客戶常問的問題找題材，選定讀者，寫出短自介和第一個題目。</p></li>
+        <li class="card"><h3>寫出第一篇讓人想讀完的長文</h3><p>用場景開頭、用自己的經歷講清楚觀點，再依回饋調整。</p></li>
+        <li class="card"><h3>把一篇文章變成一週的內容</h3><p>從一篇文章挑出觀點、案例和方法，改寫成 Threads、Facebook 和 IG 輪播。</p></li>
+        <li class="card"><h3>讀者看完，怎麼走到下一步</h3><p>把文章接到回信、社群或預約，讓讀者知道去哪裡找你。</p></li>
+        <li class="card"><h3>加碼課程｜把文章做成影音</h3><p>想做影音時，練習把寫好的文章轉成腳本，延伸為影片、錄音或動畫。</p></li>
+        <li class="card"><h3>把讀者變成客戶</h3><p>練習用文章介紹現有商品、說清楚方案價值，並用私訊跟進客戶需求。</p></li>
+        <li class="card"><h3>AI 資源庫</h3><p>提供長文骨架、輪播模板、改稿指令、私訊範例。</p></li>
+      </ol>
+      <div class="grid grid-four course-extras">
+        <div class="card"><h3>品牌定位</h3><p>梳理品牌創辦人的特質和價值觀。</p></div>
+        <div class="card"><h3>個人神話故事</h3><p>練習說自己的故事、寫腳本，建立內容方向。</p></div>
+        <div class="card"><h3>30 日說故事挑戰</h3><p>一步一步練習，把自己的故事寫出來。</p></div>
+        <div class="card"><h3>直播 QA 回放</h3><p>在教室回看直播裡討論的問題。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="instructors" aria-labelledby="instructors-title">
+    <div class="wrap">
+      <div class="section-head"><h2 id="instructors-title">兩位講師，各帶你練一段</h2></div>
+      <div class="grid grid-two">
+        <div class="card"><span class="label">文字創作</span><h3 class="mentor-name">駿</h3><p>主講直播帶寫課，帶你找定位、寫長文和建立發文習慣，也會提供文案修改建議。</p></div>
+        <div class="card"><span class="label">獲客與成交</span><h3 class="mentor-name">Cody</h3><p>帶你把讀者引到能和你聯繫的地方，練習用私訊了解需求、介紹商品和跟進詢問。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band band-alt" id="fit" aria-labelledby="fit-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="fit-title">慢行者適合你嗎？</h2>
+        <p class="lead">如果你是美業老闆、顧問、教練、講師或自由職人，可以用平常回答客戶的問題、累積的經驗和專業作為寫作題材。</p>
+      </div>
+      <div class="grid grid-two">
+        <div class="card">
+          <h3>適合加入的人</h3>
+          <ul><li>已經有商品或服務</li><li>想透過個人品牌獲取更多客戶</li><li>不想過度依賴短影片流量</li><li>想提升文字表達與成交能力</li><li>願意實際執行並接受回饋</li></ul>
+        </div>
+        <div class="card">
+          <h3>不適合加入的人</h3>
+          <ul><li>目前完全沒有商品或服務</li><li>想要別人全權代操社群</li><li>期待不需要執行就能獲得收入</li><li>需要深度一對一商業顧問服務</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="value" aria-labelledby="value-title">
+    <div class="wrap narrow">
+      <div class="section-head">
+        <h2 id="value-title">一年陪跑方案與費用</h2>
+        <p class="lead">一年包含完整課程、直播帶寫、團體 QA、每月主題直播、文案回饋，以及現有主打商品與私訊對話的調整建議。教室提供 AI 資源庫、模板及社群作業區。</p>
+      </div>
+      <div class="card price-panel">
+        <div data-promo hidden>
+          <p class="label">黑五優惠</p>
+          <div class="price-row">
+            <p class="price">US$1,200<small>／年</small></p>
+            <p class="price-note"><s>原價 US$2,000／年</s></p>
+          </div>
+          <p class="disclosure">11/30 23:59（台灣時間）截止，之後恢復原價。</p>
+        </div>
+        <div data-standard>
+          <p class="label">年訂閱</p><p class="price">US$2,000<small>／年</small></p>
+        </div>
+        <a class="button section-action" href="#join">查看報名與付款方式</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="band band-alt" id="faq" aria-labelledby="faq-title">
+    <div class="wrap narrow">
+      <div class="section-head"><h2 id="faq-title">加入前你可能想問</h2></div>
+      <div class="faq">
+        <details><summary>我已經有商品，但不擅長寫文案，可以加入嗎？</summary><p>可以。從客戶會問的問題開始練，先把商品能幫誰、能解決什麼問題寫清楚。寫好的文案可以貼到社群作業區，取得輕量修改建議。</p></details>
+        <details><summary>我打字很慢，也沒寫過長文，跟得上嗎？</summary><p>可以。課程從找題目和寫第一篇長文開始。你可以從每週寫作題目挑一個練習，寫完貼到作業區。</p></details>
+        <details><summary>我完全不想拍影片，可以嗎？</summary><p>可以。你可以用 Threads、Facebook、IG 輪播或長文發內容，再用文字私訊和客戶對話。影片腳本是想做影音時才需要用到的延伸單元。</p></details>
+        <details><summary>我還沒有商品，適合加入嗎？</summary><p>目前這個方案以已有商品或服務的人為主。先確立你要賣的商品或服務，再帶著它練習寫內容、獲客和成交，會比較有方向。</p></details>
+        <details><summary>我的產業適合用文字獲客嗎？</summary><p>美業、顧問、教練、講師、自由職人和販售實體商品的生意，都可以從客戶常問的問題寫起。試著說清楚你的服務或商品能幫誰、解決什麼問題，再引導有需求的讀者聯繫你。</p></details>
+        <details><summary>可以請你們幫我看商品銷售文案嗎？</summary><p>可以。帶你現有的主打商品和實際寫好的文案來，我們會提供銷售文案、價值表達和 Offer 的調整方向。回饋以現有商品的銷售表達為範圍。</p></details>
+        <details><summary>可以分析我跟客戶的私訊對話嗎？</summary><p>可以。先移除對話裡的姓名、帳號、聯絡方式與其他識別資訊，再帶到團體 QA 討論回覆方式、客戶疑慮及下一步。</p></details>
+        <details><summary>私域一定要用 Skool 嗎？</summary><p>你可以把讀者帶到自己使用的社群、預約頁或聯繫管道。課程和陪跑社群在 Skool。</p></details>
+        <details><summary>沒辦法參加直播怎麼辦？</summary><p>團體 QA 和每月主題直播課可在教室看回放。有想討論的問題，也可以先在社群提問。</p></details>
+        <details><summary>什麼時候開始上課？</summary><p>12/6 開課，完整課表會在開課前公布。</p></details>
+        <details><summary>如何付款及申請分期？</summary><p>全額付款請從報名區進入 Skool，選擇年訂閱。想透過和潤分 6 期，請填寫報名區的分期申請表，填完後我們會用 LINE 聯絡你。</p></details>
+        <details data-promo hidden><summary>黑五價到什麼時候？</summary><p>黑五優惠 US$1,200／年，11/30 23:59（台灣時間）截止，之後恢復原價 US$2,000／年。</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="band join" id="join" aria-labelledby="join-title">
+    <div class="wrap narrow">
+      <div class="card join-card">
+        <div class="section-head">
+          <span class="label" data-promo hidden>黑五優惠</span>
+          <h2 id="join-title">接下來一年，學會用文字經營自己的生意</h2>
+          <p class="lead">帶著你的商品來，用一年的課程、團體陪跑與回饋，練習寫內容、獲取客戶和跟進詢問。</p>
+        </div>
+        <div data-promo hidden>
+          <div class="price-row">
+            <p class="price">US$1,200<small>／年</small></p>
+            <p class="price-note"><s>原價 US$2,000／年</s></p>
+          </div>
+          <p class="disclosure">黑五優惠 11/30 23:59（台灣時間）截止。</p>
+          <div class="countdown" role="timer" aria-label="黑五優惠倒數">
+            <div><b data-countdown="days">00</b><span>天</span></div>
+            <div><b data-countdown="hours">00</b><span>時</span></div>
+            <div><b data-countdown="minutes">00</b><span>分</span></div>
+            <div><b data-countdown="seconds">00</b><span>秒</span></div>
+          </div>
+        </div>
+        <p class="price" data-standard>US$2,000<small>／年</small></p>
+        <div class="join-actions">
+          <a class="button" href="https://www.skool.com/zzzz-4955/about"><span data-promo hidden>以黑五優惠加入慢行者</span><span data-standard>加入慢行者</span></a>
+          <a class="button button-secondary" href="https://docs.google.com/forms/d/e/1FAIpQLSflcnGmtVJgQOcNOP5yFSGkgJsEaDJg1ZWQokfay_C7DKJu1g/viewform" target="_blank" rel="noopener">申請和潤六期分期</a>
+        </div>
+        <p class="disclosure">年訂閱的實際扣款金額以 Skool 結帳頁為準。填完分期申請後，我們會用 LINE 聯絡你。</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">慢行者｜打字很慢，但可以走得很遠</div></footer>
+
+<script>
+  const viewer = document.querySelector('#proof-viewer');
+  const fullImage = viewer.querySelector('img');
+  const fullImageLink = viewer.querySelector('.proof-full');
+
+  for (const button of document.querySelectorAll('.proof')) {
+    button.addEventListener('click', () => {
+      const thumbnail = button.querySelector('img');
+      fullImage.src = thumbnail.currentSrc || thumbnail.src;
+      fullImage.alt = button.textContent.trim();
+      fullImageLink.href = fullImage.src;
+      viewer.showModal();
+    });
+  }
+
+  viewer.querySelector('.proof-close').addEventListener('click', () => viewer.close());
+  viewer.addEventListener('click', (event) => {
+    if (event.target !== viewer) return;
+    const bounds = viewer.getBoundingClientRect();
+    if (event.clientX < bounds.left || event.clientX > bounds.right ||
+        event.clientY < bounds.top || event.clientY > bounds.bottom) {
+      viewer.close();
+    }
+  });
+
+  // 沿用正式頁的黑五截止時間，查價以台灣時區的絕對時間計算。
+  const offerEnds = Date.parse('2026-11-30T23:59:59+08:00');
+  const promoElements = document.querySelectorAll('[data-promo]');
+  const standardElements = document.querySelectorAll('[data-standard]');
+  const miniClock = document.querySelector('[data-countdown-mini]');
+  const clock = Object.fromEntries(
+    Array.from(document.querySelectorAll('[data-countdown]'), (field) => [field.dataset.countdown, field])
+  );
+  const pad = (number) => String(number).padStart(2, '0');
+  let timer;
+
+  function updateOffer() {
+    const remaining = offerEnds - Date.now();
+    const active = remaining > 0;
+
+    for (const element of promoElements) element.hidden = !active;
+    for (const element of standardElements) element.hidden = active;
+
+    if (!active) {
+      clearTimeout(timer);
+      return;
+    }
+
+    const secondsLeft = Math.ceil(remaining / 1000);
+    const days = Math.floor(secondsLeft / 86400);
+    const hours = Math.floor(secondsLeft % 86400 / 3600);
+    const minutes = Math.floor(secondsLeft % 3600 / 60);
+    const seconds = secondsLeft % 60;
+
+    clock.days.textContent = pad(days);
+    clock.hours.textContent = pad(hours);
+    clock.minutes.textContent = pad(minutes);
+    clock.seconds.textContent = pad(seconds);
+    miniClock.textContent = '剩 ' + days + ' 天 ' + pad(hours) + ':' + pad(minutes) + ':' + pad(seconds);
+    timer = setTimeout(updateOffer, remaining % 1000 || 1000);
+  }
+
+  updateOffer();
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) return;
+    clearTimeout(timer);
+    updateOffer();
+  });
+</script>
+</body>
+</html>
