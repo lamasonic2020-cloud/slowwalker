@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>短影音有流量，卻沒人買？｜慢行者 12/19 免費直播</title>
+<meta name="description" content="12/19（六）21:00 慢行者免費 YouTube 直播。駿和 Cody 拆給你看：影片有人看卻沒人問，中間少了哪一步，怎麼用文字把觀眾變成客戶。">
+<link rel="icon" type="image/png" href="../favicon.png">
+<meta property="og:title" content="短影音有流量，卻沒人買？｜12/19 慢行者免費直播">
+<meta property="og:description" content="12/19（六）21:00 YouTube 直播，駿 × Cody。留到最後送《長文骨架＋私訊開場範例》。">
+<meta property="og:image" content="https://lamasonic2020-cloud.github.io/slowwalker/logo.jpg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@600;900&display=swap">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'Noto Sans TC',system-ui,sans-serif;color:#E8F2EA;background:#030504;line-height:1.6}
+h1,h2{font-family:'Noto Serif TC','Noto Sans TC',serif}
+a{color:#5FD98A}
+.nw{display:inline-block}
+.sec{padding:80px 24px}.sec.alt{background:#07110C}
+.sec-in{max-width:1080px;margin:0 auto;display:flex;flex-direction:column;gap:32px}
+.eyebrow{margin:0 0 8px;font-size:15px;font-weight:700;color:#5FD98A;letter-spacing:.08em}
+.sec h2{margin:0;font-size:clamp(28px,4vw,42px);font-weight:900;line-height:1.3}
+.sec-lead{margin:12px 0 0;font-size:17px;color:#A9C2B1}
+
+/* hero */
+.hero{background:#000;padding:72px 24px 88px;border-bottom:1px solid #1E4A30}
+.hero-in{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:48px;align-items:center}
+.brand{display:flex;align-items:center;gap:12px;margin:0 0 28px}
+.brand img{width:48px;height:48px;border-radius:10px;object-fit:cover}
+.brand span{font-weight:700;letter-spacing:.12em;color:#A9C2B1}
+.live-tag{display:inline-flex;align-items:center;gap:8px;margin:0 0 18px;padding:6px 14px;border:1px solid #1E4A30;border-radius:999px;font-size:15px;font-weight:700;color:#5FD98A}
+.live-tag::before{content:'';width:8px;height:8px;border-radius:50%;background:#E07A5F;box-shadow:0 0 10px #E07A5F}
+.hero h1{margin:0;font-size:clamp(44px,7.4vw,84px);font-weight:900;line-height:1.12}
+.hero h1 em{font-style:normal;color:#5FD98A}
+.hero-sub{margin:24px 0 0;max-width:560px;font-size:clamp(17px,2vw,20px);color:#A9C2B1}
+.meta{margin:28px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:10px}
+.meta li{padding:8px 14px;background:#0B1A12;border:1px solid #1E4A30;border-radius:10px;font-size:15px;font-weight:700}
+@media (max-width:900px){.hero-in{grid-template-columns:1fr;gap:40px}.hero{padding-top:48px}}
+
+/* signup card */
+.signup{background:#0B1A12;border:1px solid #1E4A30;border-top:6px solid #5FD98A;border-radius:16px;padding:28px 26px;box-shadow:0 0 60px rgba(95,217,138,.12);scroll-margin-top:24px}
+.signup h2{margin:0 0 6px;font-family:'Noto Sans TC',sans-serif;font-size:22px;font-weight:900}
+.signup .note{margin:0 0 20px;font-size:15px;color:#A9C2B1}
+.cd{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:0 0 22px}
+.cd div{background:#000;border:1px solid #1E4A30;border-radius:10px;padding:10px 0 6px;text-align:center}
+.cd b{display:block;font-size:28px;font-weight:900;line-height:1.1;font-variant-numeric:tabular-nums}
+.cd small{font-size:13px;color:#7E9787}
+.cd-live{margin:0 0 22px;padding:12px 14px;border:1px solid #E07A5F;border-radius:10px;font-weight:700;color:#F1A48F}
+label{display:block;margin:0 0 6px;font-size:15px;font-weight:700}
+input[type=text],input[type=email]{display:block;width:100%;margin:0 0 16px;padding:14px 16px;font:inherit;font-size:17px;color:#E8F2EA;background:#030504;border:1px solid #2C5A3E;border-radius:10px}
+input:focus{outline:2px solid #5FD98A;outline-offset:1px;border-color:#5FD98A}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.btn{display:inline-block;width:100%;padding:16px 24px;border:0;border-radius:10px;background:#5FD98A;color:#03130A;font:inherit;font-size:19px;font-weight:900;text-align:center;text-decoration:none;cursor:pointer;box-shadow:0 0 32px rgba(95,217,138,.35)}
+.btn:hover{background:#8BEAAB;color:#03130A}
+.btn[disabled]{opacity:.6;cursor:wait}
+.btn.ghost{background:transparent;color:#5FD98A;border:2px solid #5FD98A;box-shadow:none}
+.btn.ghost:hover{background:#0B1A12;color:#8BEAAB}
+.form-msg{min-height:1.4em;margin:12px 0 0;font-size:15px;color:#F1A48F}
+.fine{margin:14px 0 0;font-size:13px;color:#7E9787}
+.done{display:flex;flex-direction:column;gap:14px}
+.done h2{color:#5FD98A}
+.done p{margin:0;color:#A9C2B1}
+[hidden]{display:none!important}
+
+/* gift */
+.gift{display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px;align-items:center;background:#0B1A12;border:1px solid #1E4A30;border-left:6px solid #3FB6C9;border-radius:16px;padding:32px}
+.gift-icon{display:grid;place-items:center;width:96px;height:96px;border-radius:20px;background:#03130A;border:1px solid #1E4A30}
+.gift-icon svg{width:48px;height:48px;fill:none;stroke:#3FB6C9;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.gift h3{margin:0 0 8px;font-size:clamp(21px,2.6vw,26px);font-weight:900}
+.gift p{margin:0;font-size:17px;color:#A9C2B1}
+.gift ul{margin:12px 0 0;padding-left:1.2em;font-size:17px;color:#E8F2EA}
+.gift li+li{margin-top:6px}
+.gift li::marker{color:#3FB6C9}
+@media (max-width:640px){.gift{grid-template-columns:1fr;padding:26px 22px}.gift-icon{width:72px;height:72px}}
+
+/* learn */
+.learn{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.learn li{background:#0B1A12;border:1px solid #1E4A30;border-radius:14px;padding:26px 24px}
+.learn .no{display:block;margin:0 0 10px;font-family:'Noto Serif TC',serif;font-size:32px;font-weight:900;line-height:1;color:#5FD98A}
+.learn h3{margin:0 0 8px;font-size:20px;font-weight:700}
+.learn p{margin:0;font-size:16px;color:#A9C2B1}
+
+/* fit */
+.fit{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:12px}
+.fit li{position:relative;padding:18px 20px 18px 52px;background:#0B1A12;border:1px solid #1E4A30;border-radius:12px;font-size:17px}
+.fit li::before{content:'';position:absolute;left:22px;top:24px;width:14px;height:8px;border-left:2px solid #5FD98A;border-bottom:2px solid #5FD98A;transform:rotate(-45deg)}
+
+/* speakers */
+.speakers{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:16px}
+.card{background:#0B1A12;border:1px solid #1E4A30;border-top:6px solid #5FD98A;border-radius:14px;padding:24px}
+.card.alt{border-top-color:#3FB6C9}.card.alt .tag{color:#3FB6C9}
+.card .tag{margin:0;font-size:14px;font-weight:700;color:#5FD98A}
+.card h3{margin:6px 0 10px;font-size:26px;font-weight:900}
+.card p{margin:0;font-size:16px;color:#A9C2B1}
+
+/* proof */
+.proof-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.proof{margin:0;border:1px solid #1E4A30;border-radius:14px;overflow:hidden;background:#000}
+.proof img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.proof figcaption{padding:12px 16px;background:#0B1A12;font-weight:700;border-top:1px solid #1E4A30}
+.disclaimer{margin:0;font-size:14px;color:#7E9787}
+
+/* closing */
+.closing{background:#000;padding:96px 24px;border-top:1px solid #1E4A30;text-align:center}
+.closing-in{max-width:720px;margin:0 auto;display:flex;flex-direction:column;gap:20px;align-items:center}
+.closing h2{margin:0;font-size:clamp(30px,4.6vw,48px);font-weight:900;line-height:1.25}
+.closing p{margin:0;font-size:18px;color:#A9C2B1}
+.closing .btn{width:auto;padding:18px 48px}
+footer{padding:28px 24px 40px;text-align:center;font-size:13px;color:#7E9787;background:#000}
+footer a{color:#7E9787}
+</style>
+</head>
+<body>
+
+<header class="hero">
+<div class="hero-in">
+<div>
+<p class="brand"><img src="../logo.jpg" alt="" width="48" height="48"><span>慢行者 SLOW</span></p>
+<p class="live-tag">免費 YouTube 直播</p>
+<h1>短影音有流量<br><em>卻沒人買？</em></h1>
+<p class="hero-sub">影片觀看數很好看，私訊卻沒幾則。這場直播，駿和 Cody 用文字拆給你看：從滑過你影片的人，到私訊問你怎麼買的人，中間少了哪一步。</p>
+<ul class="meta">
+<li>12/19（六）21:00–22:30</li>
+<li>台灣時間</li>
+<li>YouTube 直播・免費</li>
+</ul>
+</div>
+
+<div class="signup" id="signup">
+<div id="signup-form-wrap">
+<h2>免費報名</h2>
+<p class="note">填好送出，直播連結會寄到你的信箱</p>
+<div class="cd" id="cd" aria-label="距離直播開始">
+<div><b data-u="d">--</b><small>天</small></div>
+<div><b data-u="h">--</b><small>時</small></div>
+<div><b data-u="m">--</b><small>分</small></div>
+<div><b data-u="s">--</b><small>秒</small></div>
+</div>
+<p class="cd-live" id="cd-live" hidden></p>
+<form id="signup-form" novalidate>
+<label for="f-name">怎麼稱呼你</label>
+<input id="f-name" name="name" type="text" autocomplete="name" maxlength="60" required>
+<label for="f-email">Email</label>
+<input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="120" required>
+<div class="hp" aria-hidden="true"><label for="f-web">網站</label><input id="f-web" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+<button class="btn" type="submit" id="f-btn">免費報名</button>
+<p class="form-msg" id="f-msg" role="alert"></p>
+<p class="fine">你的 Email 只用來寄這場直播的連結和慢行者的相關通知，隨時可以退訂。</p>
+</form>
+</div>
+
+<div class="done" id="signup-done" hidden>
+<h2>報名成功</h2>
+<p>確認信會寄到你的信箱，幾分鐘內沒收到，看一下垃圾郵件或促銷內容。</p>
+<p>直播連結也先放在這裡，週六晚上 9 點點進來就好：</p>
+<a class="btn" id="live-link" href="https://www.youtube.com/watch?v=zMShabCf6WI" target="_blank" rel="noopener">打開 YouTube 直播</a>
+<a class="btn ghost" id="cal-link" href="#" target="_blank" rel="noopener">加到 Google 日曆</a>
+</div>
+</div>
+</div>
+</header>
+
+<section class="sec alt">
+<div class="sec-in" style="max-width:880px">
+<div>
+<p class="eyebrow">留到最後的人有</p>
+<h2>直播最後送你兩份範本</h2>
+</div>
+<div class="gift">
+<span class="gift-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></span>
+<div>
+<h3>《長文骨架＋私訊開場範例》</h3>
+<p>慢行者學員平常在用的兩份東西，直播最後公布領取方式：</p>
+<ul>
+<li>長文骨架：把一個主題寫成一篇讓人看完想找你的長文</li>
+<li>私訊開場範例：讀者私訊進來時，第一句怎麼回、怎麼問出需求</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="sec">
+<div class="sec-in">
+<div>
+<p class="eyebrow">直播內容</p>
+<h2>這場直播，會講這三件事</h2>
+</div>
+<ol class="learn">
+<li><span class="no">01</span><h3>為什麼影片有人看，卻沒人問</h3><p>滑過你影片的人和會跟你買的人，在意的東西不一樣。先分清楚，才知道內容要寫給誰。</p></li>
+<li><span class="no">02</span><h3>用一篇文字接住看過你的人</h3><p>把你的專業、故事和做事的方式寫清楚，讓看過影片的人知道為什麼要找你。</p></li>
+<li><span class="no">03</span><h3>私訊問完價格就消失，怎麼接</h3><p>從第一句回覆、問出需求到處理疑慮，把一則詢問往成交推一步。</p></li>
+</ol>
+</div>
+</section>
+
+<section class="sec alt">
+<div class="sec-in" style="max-width:960px">
+<div>
+<p class="eyebrow">適合誰來聽</p>
+<h2>如果你也是這樣，週六晚上來</h2>
+</div>
+<ul class="fit">
+<li>有自己的商品或服務，短影音有觀看，詢問卻很少</li>
+<li>每週拍片、剪片花掉好幾個小時，換不到幾個客戶</li>
+<li>常有人私訊問價格，回完就沒下文</li>
+<li>想試試用文字經營，不想一直追短影音流量</li>
+</ul>
+</div>
+</section>
+
+<section class="sec">
+<div class="sec-in">
+<div>
+<p class="eyebrow">誰來講</p>
+<h2>慢行者的兩位講師</h2>
+</div>
+<div class="speakers">
+<div class="card"><p class="tag">文字創作</p><h3>駿</h3><p>慢行者直播帶寫課主講。帶學員找定位、寫長文、養成發文習慣，也幫學員改文案。</p></div>
+<div class="card alt"><p class="tag">獲客與成交</p><h3>Cody</h3><p>帶學員把讀者引到能聯繫你的地方，用私訊了解需求、介紹商品、跟進詢問。</p></div>
+</div>
+</div>
+</section>
+
+<section class="sec alt">
+<div class="sec-in">
+<div>
+<p class="eyebrow">慢行者學員</p>
+<h2>他們用文字換到的結果</h2>
+</div>
+<div class="proof-grid">
+<figure class="proof"><img src="../testimonials/6.jpg" alt="一篇文章成交 10 萬的截圖" loading="lazy" width="1920" height="1080"><figcaption>一篇文章成交 10 萬</figcaption></figure>
+<figure class="proof"><img src="../testimonials/2.jpg" alt="限動文字成交五位數的截圖" loading="lazy" width="1920" height="1080"><figcaption>限動文字成交五位數</figcaption></figure>
+<figure class="proof"><img src="../testimonials/4.jpg" alt="透過文字獲取 100 個名單的截圖" loading="lazy" width="1920" height="1080"><figcaption>透過文字獲取 100 個名單</figcaption></figure>
+</div>
+<p class="disclaimer">以上為個別案例，實際成果取決於商品、受眾及執行情況</p>
+</div>
+</section>
+
+<section class="closing">
+<div class="closing-in">
+<h2>週六晚上 9 點<br>YouTube 見</h2>
+<p>12/19（六）21:00，帶著你的商品來，看完就知道下一篇該寫什麼</p>
+<a class="btn" href="#signup" id="to-signup">免費報名</a>
+</div>
+</section>
+
+<footer>© 慢行者　<a href="../">認識慢行者</a></footer>
+
+<script>
+(function(){
+  // 部署 Apps Script 後，把網頁應用程式網址貼在這裡
+  var ENDPOINT = 'https://script.google.com/macros/s/AKfycbwvOZbNjRXAnhohV6OtGYA7YeXCDuFpuGqo80g53yw6ZvnFAz26OePHYanoe2tO9TnPoQ/exec';
+  var START = new Date('2026-12-19T21:00:00+08:00').getTime();
+  var END = new Date('2026-12-19T22:30:00+08:00').getTime();
+  var LIVE = 'https://www.youtube.com/watch?v=zMShabCf6WI';
+  var KEY = 'slowwalker-live-1219';
+
+  // 倒數
+  var cd = document.getElementById('cd'), live = document.getElementById('cd-live');
+  var cells = {}; cd.querySelectorAll('b').forEach(function(b){cells[b.dataset.u]=b;});
+  function pad(n){return n<10?'0'+n:''+n;}
+  function tick(){
+    var now = Date.now(), diff = START - now;
+    if (diff <= 0) {
+      cd.hidden = true; live.hidden = false;
+      live.textContent = now < END ? '直播進行中，報名後馬上可以進場' : '這場直播已經結束，報名可以收到之後的直播通知';
+      return false;
+    }
+    var s = Math.floor(diff/1000);
+    cells.d.textContent = Math.floor(s/86400);
+    cells.h.textContent = pad(Math.floor(s%86400/3600));
+    cells.m.textContent = pad(Math.floor(s%3600/60));
+    cells.s.textContent = pad(s%60);
+    return true;
+  }
+  if (tick()) { var t = setInterval(function(){ if(!tick()) clearInterval(t); }, 1000); }
+
+  // 加到 Google 日曆
+  document.getElementById('cal-link').href = 'https://calendar.google.com/calendar/render?action=TEMPLATE'
+    + '&text=' + encodeURIComponent('慢行者免費直播｜短影音有流量，卻沒人買？')
+    + '&dates=20261219T130000Z/20261219T143000Z'
+    + '&details=' + encodeURIComponent('直播連結：' + LIVE)
+    + '&location=' + encodeURIComponent(LIVE);
+
+  var wrap = document.getElementById('signup-form-wrap'), done = document.getElementById('signup-done');
+  function showDone(){ wrap.hidden = true; done.hidden = false; }
+  try { if (localStorage.getItem(KEY)) showDone(); } catch(e){}
+
+  // 報名
+  var form = document.getElementById('signup-form'), btn = document.getElementById('f-btn'), msg = document.getElementById('f-msg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var fName = document.getElementById('f-name'), fEmail = document.getElementById('f-email');
+    var name = fName.value.trim(), email = fEmail.value.trim();
+    msg.textContent = '';
+    if (!name) { msg.textContent = '請填你的稱呼'; fName.focus(); return; }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { msg.textContent = 'Email 格式好像不對，再檢查一下'; fEmail.focus(); return; }
+    if (!ENDPOINT) { msg.textContent = '報名系統還在設定中，請稍後再試'; return; }
+    var q = new URLSearchParams(location.search), src = [];
+    ['utm_source','utm_medium','utm_campaign'].forEach(function(k){ if (q.get(k)) src.push(k.slice(4)+'='+q.get(k)); });
+    var body = new URLSearchParams({ name: name, email: email, website: document.getElementById('f-web').value, source: src.join('&') || document.referrer || 'direct' });
+    btn.disabled = true; btn.textContent = '送出中…';
+    fetch(ENDPOINT, { method: 'POST', mode: 'no-cors', body: body })
+      .then(function(){
+        try { localStorage.setItem(KEY, '1'); } catch(e){}
+        showDone();
+        done.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      })
+      .catch(function(){
+        btn.disabled = false; btn.textContent = '免費報名';
+        msg.textContent = '網路好像斷了，送不出去，再按一次試試';
+      });
+  });
+
+  document.getElementById('to-signup').addEventListener('click', function(){
+    setTimeout(function(){ var n = document.getElementById('f-name'); if (n && !wrap.hidden) n.focus({ preventScroll: true }); }, 450);
+  });
+})();
+</script>
+</body>
+</html>
