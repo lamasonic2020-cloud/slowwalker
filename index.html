@@ -110,6 +110,20 @@ a{color:#5FD98A}a:hover{color:#8BEAAB}
 .group-title{margin:0 0 14px;display:flex;align-items:baseline;gap:6px 14px;flex-wrap:wrap;font-size:22px;font-weight:700}
 .group-title span{font-size:14px;font-weight:700;color:#5FD98A;letter-spacing:.06em}
 .group-note{margin:12px 0 0;font-size:14px;color:#7E9787}
+.bonus{display:flex;flex-wrap:wrap;gap:20px 32px;align-items:center;justify-content:space-between;background:#03130A;border:2px solid #5FD98A;border-radius:16px;padding:28px;box-shadow:0 0 40px rgba(95,217,138,.16)}
+.bonus>div{flex:1 1 380px;min-width:0}
+.bonus .tag{display:inline-block;margin:0;padding:4px 12px;border-radius:999px;background:#5FD98A;color:#03130A;font-size:14px;font-weight:700;letter-spacing:.06em}
+.bonus h3{margin:14px 0 8px;font-size:clamp(22px,2.8vw,28px);font-weight:700;line-height:1.35}
+.bonus p{margin:0;font-size:17px;color:#A9C2B1}
+.bonus .bonus-note{margin-top:10px;font-size:15px;font-weight:700;color:#E8F2EA}
+.bonus .bonus-value{flex:none;font-size:15px}
+.bonus-value strong{display:block;font-family:'Noto Serif TC',serif;font-size:clamp(28px,3.6vw,38px);font-weight:900;line-height:1.2;color:#5FD98A}
+.stack.compact li.stack-total+li{border-top:1px solid #1E4A30}
+.stack.compact li.stack-bonus{background:#03130A}
+.stack.compact .stack-bonus h3{font-weight:700}
+.stack-bonus small{display:block;margin-bottom:2px;font-size:13px;font-weight:700;letter-spacing:.06em;color:#5FD98A}
+.join-bonus{margin:0;padding:14px 18px;border-left:4px solid #5FD98A;border-radius:0 10px 10px 0;background:#0B1A12;font-size:16px}
+.join-bonus b{display:block;margin-bottom:2px;color:#5FD98A}
 .fit-yes li::marker{color:#5FD98A}.fit-no{border-top-color:#7E9787}.fit-no li::marker{color:#7E9787}
 button{font:inherit;color:inherit}
 .proof span{display:block;padding:12px 16px;background:#0B1A12;color:#E8F2EA;font-weight:700;text-align:left;border-top:1px solid #1E4A30}
@@ -254,6 +268,15 @@ button{font:inherit;color:inherit}
 <div class="card"><p class="tag">每週</p><h3>寫作題目和作業區</h3><p>每週一個題目，寫完貼上來，同學互相留言</p></div>
 </div>
 </div>
+<div class="bonus">
+<div>
+<p class="tag">直播限定加碼</p>
+<h3>私人 LINE 一對一，<span class="nw">不限次數提問</span></h3>
+<p>文案、私訊對話、報價，卡住就直接丟上來問，不用等下一場 QA</p>
+<p class="bonus-note">只給在直播當場加入的人，限額 50 人，直播結束就收回</p>
+</div>
+<p class="bonus-value">價值<strong>NT$330,000</strong>以上</p>
+</div>
 </div>
 </section>
 
@@ -308,6 +331,8 @@ button{font:inherit;color:inherit}
 <li><div><h3>私訊成交分析</h3></div><span class="stack-value">NT$12,000</span></li>
 <li><div><h3>寫作題目＋作業互評</h3></div><span class="stack-value">一起附上</span></li>
 <li class="stack-total"><div><h3>分開買的總價</h3></div><span class="stack-value"><s>NT$175,000</s></span></li>
+<li class="stack-bonus"><div><small>直播限定加碼</small><h3>私人 LINE 一對一</h3></div><span class="stack-value">NT$330,000</span></li>
+<li class="stack-total"><div><h3>含直播加碼</h3></div><span class="stack-value"><s>NT$505,000</s></span></li>
 </ul>
 <p style="margin: 0; font-size: 18px; color: #A9C2B1">這些全部放在同一個年訂閱裡，一年 USD 1,500，約台幣 5 萬</p>
 </div>
@@ -342,8 +367,10 @@ button{font:inherit;color:inherit}
 <p style="margin: 0; font-size: 16px; font-weight: 700; letter-spacing: 0.08em; color: #5FD98A">報名中</p>
 <h2 style="margin: 0; font-size: clamp(32px, 4.6vw, 52px); font-weight: 900; line-height: 1.25"><span class="nw">用長文＋短內容，</span><span class="nw">建立你的獲客系統</span></h2>
 <p style="margin: 0; font-size: 18px; color: #A9C2B1">帶著你的商品來，用一年的課程、AI 工具和陪跑，把內容接到詢問，再接到成交</p>
+<p style="margin: 0 0 -10px; font-size: 20px; color: #A9C2B1"><s>Cody 一對一陪跑 NT$300,000 起</s></p>
 <p style="margin: 0; font-size: clamp(40px, 6vw, 60px); font-weight: 900; line-height: 1.1">USD 1,500<span style="font-size: 22px; font-weight: 700">／年</span></p>
-<p style="margin: -12px 0 0; font-size: 18px; color: #A9C2B1">約台幣 5 萬</p>
+<p style="margin: -12px 0 0; font-size: 18px; color: #A9C2B1">約台幣 5 萬，連一對一的 1/6 都不到</p>
+<p class="join-bonus"><b>直播限定加碼</b><span class="nw">直播當場加入，</span><span class="nw">再送私人 LINE 一對一，</span><span class="nw">不限次數提問，</span><span class="nw">限額 50 人</span></p>
 <a href="https://www.skool.com/zzzz-4955/about" style="display: inline-block; background: #5FD98A; color: #03130A; font-size: 20px; font-weight: 700; padding: 18px 44px; border-radius: 10px; text-decoration: none; box-shadow: 0 0 36px rgba(95,217,138,0.45)">加入慢行者</a>
 <p style="margin: 0; font-size: 16px">年訂閱，點按鈕到 Skool 頁面加入，實際扣款金額以 Skool 結帳頁為準</p>
 <a href="https://docs.google.com/forms/d/e/1FAIpQLSflcnGmtVJgQOcNOP5yFSGkgJsEaDJg1ZWQokfay_C7DKJu1g/viewform" target="_blank" rel="noopener" style="display: inline-block; border: 2px solid #5FD98A; color: #5FD98A; font-size: 18px; font-weight: 700; padding: 14px 32px; border-radius: 10px; text-decoration: none">申請無卡分期</a>
