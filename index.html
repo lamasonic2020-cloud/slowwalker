@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>慢行者｜用文字經營自己的生意</title>
-<meta name="description" content="慢行者是一年期文字變現陪跑，陪已經有商品或服務的生意人，用文字建立個人品牌、找到客戶、提高成交。">
+<title>慢行者｜透過長文＋短內容，建立你的獲客系統</title>
+<meta name="description" content="慢行者是一年期的獲客陪跑，給已經有商品或服務的業務和一人公司。從長文、短內容到私訊成交，建立自己的獲客系統。">
 <link rel="icon" type="image/png" href="favicon.png">
 <meta property="og:image" content="https://lamasonic2020-cloud.github.io/slowwalker/logo.jpg">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@600;900&display=swap">
@@ -38,6 +38,15 @@ a{color:#5FD98A}a:hover{color:#8BEAAB}
 .stack h3{margin:0 0 4px;font-size:19px;font-weight:700}
 .stack p{margin:0;font-size:15px;color:#A9C2B1}
 .stack-value{flex:none;font-size:18px;font-weight:700;color:#5FD98A;white-space:nowrap}
+.stack.compact li{padding:14px 24px;flex-wrap:nowrap}
+.stack.compact li>div{flex:1 1 auto}
+.stack.compact h3{margin:0;font-size:18px;font-weight:500}
+.stack.compact li.stack-head{background:#03130A;padding:12px 24px;gap:8px 12px}
+.stack.compact .stack-head h3{font-size:15px;font-weight:700;color:#5FD98A;letter-spacing:.04em;white-space:nowrap}
+.stack.compact .stack-head .stack-value{font-size:15px;color:#A9C2B1}
+.stack.compact li.stack-total{padding:20px 24px}
+.stack.compact .stack-total h3{font-size:21px;font-weight:700;white-space:nowrap}
+.stack.compact .stack-total .stack-value{font-size:clamp(20px,5.6vw,24px)}
 .stack-total{background:#000;border-bottom:0!important}
 .stack-total h3{font-size:21px}
 .stack-total .stack-value{font-size:24px;color:#E8F2EA}
@@ -96,6 +105,11 @@ a{color:#5FD98A}a:hover{color:#8BEAAB}
 .card p{margin:0;font-size:16px;color:#A9C2B1}
 .card ul{margin:0;padding-left:1.2em;font-size:17px;color:#A9C2B1}
 .card li+li{margin-top:8px}
+.card-grid.five{grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr))}
+.card-grid.five .card{padding:22px 20px}
+.group-title{margin:0 0 14px;display:flex;align-items:baseline;gap:6px 14px;flex-wrap:wrap;font-size:22px;font-weight:700}
+.group-title span{font-size:14px;font-weight:700;color:#5FD98A;letter-spacing:.06em}
+.group-note{margin:12px 0 0;font-size:14px;color:#7E9787}
 .fit-yes li::marker{color:#5FD98A}.fit-no{border-top-color:#7E9787}.fit-no li::marker{color:#7E9787}
 button{font:inherit;color:inherit}
 .proof span{display:block;padding:12px 16px;background:#0B1A12;color:#E8F2EA;font-weight:700;text-align:left;border-top:1px solid #1E4A30}
@@ -109,11 +123,11 @@ button{font:inherit;color:inherit}
 <div class="hero">
 <img class="hero-logo" src="logo.jpg" alt="慢行者品牌標誌 Slow" width="960" height="880" fetchpriority="high">
 <div class="hero-text" style="display: flex; flex-direction: column; gap: 24px; align-items: flex-start">
-<p style="margin: 0; font-size: 15px; font-weight: 700; letter-spacing: 0.18em; color: #5FD98A">文字 × 獲客 × 成交</p>
+<p style="margin: 0; font-size: 15px; font-weight: 700; letter-spacing: 0.18em; color: #5FD98A">長文 × 短內容 × 獲客系統</p>
 <h1 style="margin: 0; font-size: clamp(64px, 11vw, 128px); font-weight: 900; line-height: 1.05">慢行者</h1>
 <p style="margin: 0; font-size: clamp(20px, 2.6vw, 28px); color: #A9C2B1">打字很慢，但可以走得很遠</p>
-<p style="margin: 0; max-width: 720px; font-size: clamp(26px, 3.6vw, 40px); font-weight: 700; line-height: 1.4">不用每天拍影片<br>也能靠文字經營品牌<br><span style="color: #5FD98A">讓客戶主動找上你</span></p>
-<p style="margin: 0; font-size: 18px; color: #A9C2B1">給已經有商品或服務的生意人，一年的文字變現陪跑。從社群貼文、銷售文案到私訊成交，學會用文字經營自己的生意</p>
+<p style="margin: 0; max-width: 720px; font-size: clamp(26px, 3.6vw, 40px); font-weight: 700; line-height: 1.4">短內容讓人認識你<br>長文讓人信任你<br><span style="color: #5FD98A">建立你的獲客系統</span></p>
+<p style="margin: 0; font-size: 18px; color: #A9C2B1">給已經有商品或服務的業務和一人公司，一年的獲客陪跑。從長文、短內容到私訊成交，把看過你的人變成來找你的客戶</p>
 <a class="btn" href="#join">查看一年陪跑方案</a>
 </div>
 </div>
@@ -123,23 +137,23 @@ button{font:inherit;color:inherit}
 <div class="sec-in">
 <div>
 <p class="eyebrow">你是不是也這樣</p>
-<h2>你是來做生意的<br><span class="nw">怎麼最後變成</span><span class="nw">每天都在做影片？</span></h2>
+<h2><span class="nw">短影音有流量，</span><span class="nw">為什麼沒人來買？</span></h2>
 </div>
 <div class="pain">
 <div class="pain-box">
-<p style="margin: 0 0 6px; color: #A9C2B1">明明有自己的商品，也有能力幫客戶解決問題，卻每天在煩惱：</p>
+<p style="margin: 0 0 6px; color: #A9C2B1">明明有自己的商品，內容也一直在做，卻卡在這幾件事：</p>
 <ul>
-<li>今天到底要發什麼</li>
-<li>拍一支影片就花掉好幾個小時</li>
+<li>影片觀看數很好看，私訊卻沒幾則</li>
+<li>每週拍片、剪片花掉好幾個小時，換不到幾個客戶</li>
 <li>發了很多貼文，卻沒人來問</li>
 <li>客戶私訊問完價格就消失</li>
 <li>商品明明很好，卻不知道怎麼賣</li>
 </ul>
 </div>
 <div class="pain-answer">
-<p>慢行者想陪你用文字，把你的專業、故事和價值觀講清楚。</p>
-<p>讓更多人認識你、信任你，也知道為什麼要跟你買。</p>
-<p class="strong">省下拍片的時間，留給你真正擅長的事。</p>
+<p>短內容讓人認識你。會付錢的，多半是把你的長內容看完的人。</p>
+<p>慢行者陪你先寫出一篇讓人信任你的長文，再拆成輪播、Threads 和口播影片，把看過你的人帶進私訊和 LINE。</p>
+<p class="strong">同一份內容，從被看見一路接到成交。</p>
 </div>
 </div>
 </div>
@@ -160,22 +174,22 @@ button{font:inherit;color:inherit}
 <div class="sec-in" style="max-width: 880px">
 <div style="text-align: center">
 <p class="eyebrow">方法</p>
-<h2><span class="nw">一套文字能力，</span><span class="nw">四個變現環節</span></h2>
-<p class="sec-lead">從陌生人看到你，到願意付錢買你的商品</p>
+<h2><span class="nw">長文＋短內容，</span><span class="nw">接成一套獲客系統</span></h2>
+<p class="sec-lead">從陌生人第一次滑到你，到願意付錢跟你買</p>
 </div>
 <ol class="steps">
-<li><span class="step-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></span><div><h3><span class="step-no">01</span>寫出能吸引客戶的內容</h3><p>Threads、Facebook、IG 輪播貼文，讓更多潛在客戶看見你</p></div></li>
-<li><span class="step-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="8.5" cy="8" r="3.2"/><circle cx="16.5" cy="8" r="3.2"/><path d="M2.5 20c.6-3.4 3-5.5 6-5.5s5.4 2.1 6 5.5M14.5 14.6c.6-.1 1.3-.1 2-.1 3 0 5.4 2.1 6 5.5"/></svg></span><div><h3><span class="step-no">02</span>用文字建立信任</h3><p>透過故事、價值觀、專業知識，讓客戶理解為什麼要選擇你</p></div></li>
-<li><span class="step-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2.8 20.5 7.5v9L12 21.2 3.5 16.5v-9z"/><path d="M3.5 7.5 12 12l8.5-4.5M12 12v9.2"/></svg></span><div><h3><span class="step-no">03</span>寫出讓人想買的商品文案</h3><p>優化主打商品的價值主張、銷售方案與購買理由</p></div></li>
-<li><span class="step-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 4h12v9H8l-5 3.5z"/><path d="M15 9h6v9.5L17.5 16H10v-3"/></svg></span><div><h3><span class="step-no">04</span>透過文字完成成交</h3><p>學會私訊對話、挖掘需求、處理客戶疑慮，提高成交機會</p></div></li>
+<li><span class="step-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.4 9.2v5.6l4.6-2.8z"/></svg></span><div><h3><span class="step-no">01</span>短內容讓人認識你</h3><p>輪播貼文、Threads、口播影片、限動，讓還不認識你的人先看見你</p></div></li>
+<li><span class="step-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></span><div><h3><span class="step-no">02</span>長文讓人信任你</h3><p>把專業、故事和做事的方式寫清楚，讓看過你的人知道為什麼要找你</p></div></li>
+<li><span class="step-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="8.5" cy="8" r="3.2"/><circle cx="16.5" cy="8" r="3.2"/><path d="M2.5 20c.6-3.4 3-5.5 6-5.5s5.4 2.1 6 5.5M14.5 14.6c.6-.1 1.3-.1 2-.1 3 0 5.4 2.1 6 5.5"/></svg></span><div><h3><span class="step-no">03</span>把讀者帶進私域</h3><p>LINE 群、官方 LINE、Email 都教，挑你順手的，把讀者留在聯繫得到的地方</p></div></li>
+<li><span class="step-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 4h12v9H8l-5 3.5z"/><path d="M15 9h6v9.5L17.5 16H10v-3"/></svg></span><div><h3><span class="step-no">04</span>用私訊談到成交</h3><p>名單分類、主動私訊、問出需求、處理疑慮，把一則詢問往成交推一步</p></div></li>
 </ol>
 <div class="tree">
-<p class="tree-title">一篇內容，多種用途</p>
-<div class="tree-root">一篇核心文章</div>
+<p class="tree-title">一篇長文，拆成各平台的短內容</p>
+<div class="tree-root">一篇長文</div>
 <ul class="tree-kids">
-<li>Threads</li><li>Facebook</li><li>IG 輪播</li><li>短影片腳本</li>
+<li>輪播貼文</li><li>Threads</li><li>口播影片</li><li>限動</li>
 </ul>
-<p class="tree-note">先把一個主題寫清楚，再依平台調整長短和形式。想拍影片時，文章也能直接改成腳本，不用每次從頭想</p>
+<p class="tree-note">課程從長文教起。先把一個主題寫清楚，再拆成各平台的短內容，不用每個平台另外想</p>
 </div>
 </div>
 </section>
@@ -209,19 +223,37 @@ button{font:inherit;color:inherit}
 <div class="sec-in">
 <div>
 <p class="eyebrow">加入後你會拿到</p>
-<h2>接下來一年，陪你把文字用在自己的生意上</h2>
+<h2><span class="nw">一年的課程、</span><span class="nw">AI 工具和陪跑</span></h2>
 </div>
+<div>
+<p class="group-title">長內容＋短內容課程<span>5 門錄播課</span></p>
+<div class="card-grid five">
+<div class="card"><p class="tag">01</p><h3>定位課</h3><p>說清楚你幫誰、解決什麼問題，讓人一看就知道該不該找你</p></div>
+<div class="card"><p class="tag">02</p><h3>長文課</h3><p>從找題目到寫完一篇讓人看完想找你的長文</p></div>
+<div class="card"><p class="tag">03</p><h3>短內容課</h3><p>把長文拆成輪播貼文、Threads 和限動，一個素材各平台都能用</p></div>
+<div class="card"><p class="tag">04</p><h3>短影音課</h3><p>把你的故事和長文改成口播腳本，想拍影片時不用從頭想</p></div>
+<div class="card"><p class="tag">05</p><h3>私域成交課</h3><p>LINE、Email 怎麼接，名單怎麼分類，私訊怎麼談到成交</p></div>
+</div>
+</div>
+<div>
+<p class="group-title">慢行者 AI 內容系統<span>4 套工具</span></p>
 <div class="card-grid">
-<div class="card"><p class="tag">完整課程</p><h3>文字課</h3><p>Threads、Facebook、IG 輪播和長文都練，也學會把文章改成影片腳本</p></div>
-<div class="card"><p class="tag">前 4 週 · 每週一次</p><h3>直播帶寫課</h3><p>駿主講，搭配當週單元現場帶做、現場回答</p></div>
-<div class="card"><p class="tag">隨時</p><h3>文案回饋</h3><p>寫好的文案貼到作業區，拿到修改建議，知道哪裡可以寫得更清楚</p></div>
-<div class="card alt"><p class="tag">針對你現有的商品</p><h3>銷售方案優化</h3><p>幫你調整主打商品的銷售文案、價值說法和 Offer</p></div>
-<div class="card alt"><p class="tag">真實對話</p><h3>私訊成交分析</h3><p>把對話裡的姓名、帳號拿掉後帶到 QA，一起看怎麼回、怎麼處理疑慮</p></div>
-<div class="card alt"><p class="tag">雙週一次</p><h3>團體 QA 直播</h3><p>帶著寫內容、獲客、成交遇到的問題來，Cody 直播回答</p></div>
-<div class="card alt"><p class="tag">第 2 個月起 · 每月一次</p><h3>主題直播課</h3><p>每月一個文字或商業應用主題，沒跟到可以看重播</p></div>
+<div class="card alt"><p class="tag">寫</p><h3>AI 寫作系統</h3><p>照固定骨架，產出一篇 800 到 1,800 字的 Facebook 長文初稿</p></div>
+<div class="card alt"><p class="tag">改</p><h3>AI 內容團隊</h3><p>幫你做自介健檢、檢查 Hook、寫影片文案和口播腳本</p></div>
+<div class="card alt"><p class="tag">剪</p><h3>AI 自動剪輯</h3><p>Codex、Claude 都能用，剪掉卡詞和停頓，自動上繁體中文字幕</p></div>
+<div class="card alt"><p class="tag">範本</p><h3>AI 資源庫</h3><p>長文骨架、輪播模板、改稿指令、私訊範例，直接拿去用</p></div>
+</div>
+<p class="group-note">會用到 ChatGPT、Claude 這類 AI 工具，帳號和月費需要自己準備</p>
+</div>
+<div>
+<p class="group-title">一整年的陪跑</p>
+<div class="card-grid">
+<div class="card"><p class="tag">雙週一次 · 一年約 24 場</p><h3>直播 QA</h3><p>帶著做內容、獲客、成交遇到的問題來，直播現場回答，每場都有回放</p></div>
+<div class="card"><p class="tag">每週 2 篇</p><h3>文案回饋</h3><p>寫好的文案貼到作業區，每篇 500 字內，拿到修改建議</p></div>
+<div class="card"><p class="tag">真實對話</p><h3>私訊成交分析</h3><p>把對話裡的姓名、帳號拿掉後帶到 QA，一起看怎麼回、怎麼處理疑慮</p></div>
 <div class="card"><p class="tag">每週</p><h3>寫作題目和作業區</h3><p>每週一個題目，寫完貼上來，同學互相留言</p></div>
 </div>
-<p style="margin: 0; font-size: 16px; color: #A9C2B1">完整課表會在 12/6 開課前公布</p>
+</div>
 </div>
 </section>
 
@@ -232,8 +264,8 @@ button{font:inherit;color:inherit}
 <h2>兩位講師，各帶你練一段</h2>
 </div>
 <div class="card-grid two">
-<div class="card"><p class="tag">文字創作</p><h3 style="font-size: 26px">駿</h3><p>直播帶寫課主講。帶你找定位、寫長文、養成發文習慣，也給你文案修改建議</p></div>
-<div class="card alt"><p class="tag">獲客與成交</p><h3 style="font-size: 26px">Cody</h3><p>帶你把讀者引到能聯繫你的地方，練習用私訊了解需求、介紹商品、跟進詢問</p></div>
+<div class="card"><p class="tag">長文與內容</p><h3 style="font-size: 26px">駿</h3><p>帶你寫長文，再把長文拆成輪播、Threads 和口播影片，養成固定發文的節奏</p></div>
+<div class="card alt"><p class="tag">商業模式與成交</p><h3 style="font-size: 26px">Cody</h3><p>看你賣什麼、賣給誰，點出定位和獲客卡在哪裡，再帶你把讀者帶進私域、用私訊談到成交</p></div>
 </div>
 </div>
 </section>
@@ -243,11 +275,11 @@ button{font:inherit;color:inherit}
 <div>
 <p class="eyebrow">先確認一下</p>
 <h2>慢行者適合你嗎？</h2>
-<p class="sec-lead">美業老闆、顧問、教練、講師、自由職人，平常回答客戶的問題、累積的經驗，都能拿來寫</p>
+<p class="sec-lead">業務、接案者、自由工作者、個人工作室、夫妻一起顧的小店，平常回答客戶的問題、累積的經驗，都能拿來做內容</p>
 </div>
 <div class="card-grid two">
-<div class="card fit-yes"><h3>適合加入</h3><ul><li>已經有商品或服務</li><li>想靠個人品牌找到更多客戶</li><li>不想一直追短影音流量</li><li>想把文字表達和成交練起來</li><li>願意動手寫，也願意接受回饋</li></ul></div>
-<div class="card fit-no"><h3>先不要加入</h3><ul><li>目前完全沒有商品或服務</li><li>想找人幫你全權代操社群</li><li>希望不用執行就有收入</li><li>需要深度一對一商業顧問</li></ul></div>
+<div class="card fit-yes"><h3>適合加入</h3><ul><li>已經有商品或服務在賣</li><li>做業務，或一個人撐起一門生意</li><li>短影音有觀看，詢問卻很少</li><li>想讓客戶看完內容自己來問</li><li>願意動手寫，也願意接受回饋</li></ul></div>
+<div class="card fit-no"><h3>先不要加入</h3><ul><li>目前還沒有商品或服務</li><li>開電商公司的老闆，這一波先不收</li><li>想找人幫你從頭設計產品</li><li>想找人幫你全權代操社群</li><li>希望不用執行就有收入</li></ul></div>
 </div>
 </div>
 </section>
@@ -258,19 +290,26 @@ button{font:inherit;color:inherit}
 <p class="eyebrow">一年拿到的全部</p>
 <h2>如果一項一項分開買</h2>
 </div>
-<ul class="stack">
-<li><div><h3>完整文字課程</h3><p>Threads、Facebook、IG 輪播、長文，加上把文章改成影片腳本</p></div><span class="stack-value">USD 800</span></li>
-<li><div><h3>前 4 週直播帶寫課 × 4 堂</h3><p>駿主講，搭配當週單元現場帶做、現場回答</p></div><span class="stack-value">USD 600</span></li>
-<li><div><h3>一整年的文案回饋</h3><p>寫好的文案貼到作業區，拿到修改建議</p></div><span class="stack-value">USD 800</span></li>
-<li><div><h3>主打商品銷售方案優化</h3><p>針對你現有的商品，調整銷售文案、價值說法和 Offer</p></div><span class="stack-value">USD 600</span></li>
-<li><div><h3>私訊成交分析</h3><p>把真實對話帶到 QA，一起看怎麼回、怎麼處理疑慮</p></div><span class="stack-value">USD 500</span></li>
-<li><div><h3>雙週團體 QA 直播 × 一年約 26 場</h3><p>帶著寫內容、獲客、成交的問題來問 Cody，每場都有回放</p></div><span class="stack-value">USD 1,300</span></li>
-<li><div><h3>每月主題直播課 × 11 場</h3><p>第 2 個月起每月一次，沒跟到可以看重播</p></div><span class="stack-value">USD 550</span></li>
-<li><div><h3>AI 資源庫</h3><p>長文骨架、輪播模板、改稿指令、私訊範例，直接拿去用</p></div><span class="stack-value">USD 300</span></li>
-<li><div><h3>每週寫作題目＋作業區互評</h3><p>每週有題目可寫，寫完有同學留言回饋</p></div><span class="stack-value">一起附上</span></li>
-<li class="stack-total"><div><h3>分開買的總價</h3></div><span class="stack-value"><s>USD 5,450</s></span></li>
+<ul class="stack compact">
+<li class="stack-head"><div><h3>長內容＋短內容課程</h3></div><span class="stack-value">小計 NT$48,000</span></li>
+<li><div><h3>定位課</h3></div><span class="stack-value">NT$8,000</span></li>
+<li><div><h3>長文課</h3></div><span class="stack-value">NT$12,000</span></li>
+<li><div><h3>短內容課</h3></div><span class="stack-value">NT$6,000</span></li>
+<li><div><h3>短影音課</h3></div><span class="stack-value">NT$10,000</span></li>
+<li><div><h3>私域成交課</h3></div><span class="stack-value">NT$12,000</span></li>
+<li class="stack-head"><div><h3>慢行者 AI 內容系統</h3></div><span class="stack-value">小計 NT$40,600</span></li>
+<li><div><h3>AI 寫作系統</h3></div><span class="stack-value">NT$10,000</span></li>
+<li><div><h3>AI 內容團隊</h3></div><span class="stack-value">NT$15,000</span></li>
+<li><div><h3>AI 自動剪輯</h3></div><span class="stack-value">NT$12,000</span></li>
+<li><div><h3>AI 資源庫</h3></div><span class="stack-value">NT$3,600</span></li>
+<li class="stack-head"><div><h3>一整年的陪跑</h3></div><span class="stack-value">小計 NT$86,400</span></li>
+<li><div><h3>直播 QA × 24 場</h3></div><span class="stack-value">NT$43,200</span></li>
+<li><div><h3>文案回饋</h3></div><span class="stack-value">NT$31,200</span></li>
+<li><div><h3>私訊成交分析</h3></div><span class="stack-value">NT$12,000</span></li>
+<li><div><h3>寫作題目＋作業互評</h3></div><span class="stack-value">一起附上</span></li>
+<li class="stack-total"><div><h3>分開買的總價</h3></div><span class="stack-value"><s>NT$175,000</s></span></li>
 </ul>
-<p style="margin: 0; font-size: 18px; color: #A9C2B1">這些全部放在同一個年訂閱裡，一年 USD 2,000</p>
+<p style="margin: 0; font-size: 18px; color: #A9C2B1">這些全部放在同一個年訂閱裡，一年 USD 1,500，約台幣 5 萬</p>
 </div>
 </section>
 
@@ -282,15 +321,17 @@ button{font:inherit;color:inherit}
 </div>
 <div class="faq">
 <details><summary>我有商品，但不會寫文案，可以加入嗎？</summary><p>可以。先從客戶常問的問題開始練，把商品能幫誰、解決什麼問題寫清楚。寫好的文案貼到作業區，會拿到修改建議。</p></details>
+<details><summary>長內容一定要寫長文嗎？</summary><p>不一定。駿的長內容是長文，Cody 的是直播和長文。不習慣打字的人，可以先用講的錄下來，再整理成一篇文章。課程從長文教起，因為文字最容易拆成其他形式。</p></details>
 <details><summary>我打字很慢，也沒寫過長文，跟得上嗎？</summary><p>可以。課程從找題目、寫第一篇長文開始。每週有一個寫作題目，寫完貼到作業區就好，慢慢寫沒關係。</p></details>
-<details><summary>我完全不想拍影片，可以嗎？</summary><p>可以。用 Threads、Facebook、IG 輪播或長文發內容，再用私訊跟客戶聊。影片腳本是你哪天想做影音時才需要的延伸單元。</p></details>
-<details><summary>我還沒有商品，適合加入嗎？</summary><p>這個方案以已經有商品或服務的人為主。先確定你要賣什麼，再帶著它來練寫內容、獲客和成交，會比較有方向。</p></details>
-<details><summary>我的產業適合用文字獲客嗎？</summary><p>美業、顧問、教練、講師、自由職人，或賣實體商品的生意，都可以從客戶常問的問題寫起。說清楚你能幫誰、解決什麼問題，再引導有需要的讀者來找你。</p></details>
-<details><summary>可以幫我看商品的銷售文案嗎？</summary><p>可以。帶著你現有的主打商品和寫好的文案來，我們會給銷售文案、價值說法和 Offer 的調整方向。範圍是你現有商品的銷售表達。</p></details>
-<details><summary>可以分析我跟客戶的私訊對話嗎？</summary><p>可以。先把對話裡的姓名、帳號、聯絡方式拿掉，再帶到團體 QA，一起看怎麼回、客戶在擔心什麼、下一步怎麼走。</p></details>
-<details><summary>私域一定要用 Skool 嗎？</summary><p>不一定。讀者可以帶到你自己用的社群、預約頁或聯繫管道。慢行者的課程和陪跑社群在 Skool。</p></details>
-<details><summary>直播時間沒辦法到怎麼辦？</summary><p>團體 QA 和每月主題直播課都能在教室看回放。有想問的，也可以先在社群發問。</p></details>
-<details><summary>什麼時候開始上課？</summary><p>12/6 開課，完整課表會在開課前公布。</p></details>
+<details><summary>我完全不想拍影片，可以嗎？</summary><p>可以。短內容有輪播貼文、Threads 和限動，不一定要拍片。短影音課教的口播影片，等你想做的時候再用。</p></details>
+<details><summary>我還沒有商品，適合加入嗎？</summary><p>這一波只收已經有商品或服務的人。先確定你要賣什麼，再帶著它來練做內容、獲客和成交，會比較有方向。</p></details>
+<details><summary>我的產業適合嗎？</summary><p>業務、接案者、自由工作者、個人工作室、夫妻一起顧的小店，都可以從客戶常問的問題做起。說清楚你能幫誰、解決什麼問題，再引導有需要的讀者來找你。</p></details>
+<details><summary>可以幫我看商品的銷售文案嗎？</summary><p>可以。銷售文案寫好後貼到作業區，一樣會拿到修改建議。範圍是你現有的商品怎麼說、怎麼賣，我們不幫你從頭設計新產品。</p></details>
+<details><summary>可以分析我跟客戶的私訊對話嗎？</summary><p>可以。先把對話裡的姓名、帳號、聯絡方式拿掉，再帶到直播 QA，一起看怎麼回、客戶在擔心什麼、下一步怎麼走。</p></details>
+<details><summary>私域一定要用 Skool 嗎？</summary><p>不用。LINE 群、官方 LINE、Email 都會教，挑你順手的就好。慢行者自己的課程和陪跑社群在 Skool。</p></details>
+<details><summary>AI 工具我完全沒用過，可以嗎？</summary><p>可以。AI 內容系統附的是做好的指令和流程，照著步驟用就行。會用到 ChatGPT、Claude 這類工具，帳號和月費需要自己準備。</p></details>
+<details><summary>直播時間沒辦法到怎麼辦？</summary><p>雙週直播 QA 都能在教室看回放。有想問的，也可以先在社群發問。</p></details>
+<details><summary>什麼時候開始上課？</summary><p>加入後就能進 Skool 社群。這一波的課程時程確定後，會在社群公告。</p></details>
 <details><summary>怎麼付款？可以分期嗎？</summary><p>一次付清請從報名區進 Skool，選年訂閱。想透過和潤分 6 期，填報名區的分期申請表，我們會用 LINE 聯絡你。</p></details>
 </div>
 </div>
@@ -299,13 +340,14 @@ button{font:inherit;color:inherit}
 <section id="join" style="background: #000000; color: #E8F2EA; padding: 96px 24px; border-top: 1px solid #1E4A30">
 <div style="max-width: 820px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; align-items: flex-start">
 <p style="margin: 0; font-size: 16px; font-weight: 700; letter-spacing: 0.08em; color: #5FD98A">報名中</p>
-<h2 style="margin: 0; font-size: clamp(32px, 4.6vw, 52px); font-weight: 900; line-height: 1.25">12/6 開始，用文字經營自己的生意</h2>
-<p style="margin: 0; font-size: 18px; color: #A9C2B1">帶著你的商品來，用一年的課程、團體陪跑和回饋，練習寫內容、找客戶、跟進詢問</p>
-<p style="margin: 0; font-size: clamp(40px, 6vw, 60px); font-weight: 900; line-height: 1.1">USD 2,000<span style="font-size: 22px; font-weight: 700">／年</span></p>
+<h2 style="margin: 0; font-size: clamp(32px, 4.6vw, 52px); font-weight: 900; line-height: 1.25"><span class="nw">用長文＋短內容，</span><span class="nw">建立你的獲客系統</span></h2>
+<p style="margin: 0; font-size: 18px; color: #A9C2B1">帶著你的商品來，用一年的課程、AI 工具和陪跑，把內容接到詢問，再接到成交</p>
+<p style="margin: 0; font-size: clamp(40px, 6vw, 60px); font-weight: 900; line-height: 1.1">USD 1,500<span style="font-size: 22px; font-weight: 700">／年</span></p>
+<p style="margin: -12px 0 0; font-size: 18px; color: #A9C2B1">約台幣 5 萬</p>
 <a href="https://www.skool.com/zzzz-4955/about" style="display: inline-block; background: #5FD98A; color: #03130A; font-size: 20px; font-weight: 700; padding: 18px 44px; border-radius: 10px; text-decoration: none; box-shadow: 0 0 36px rgba(95,217,138,0.45)">加入慢行者</a>
 <p style="margin: 0; font-size: 16px">年訂閱，點按鈕到 Skool 頁面加入，實際扣款金額以 Skool 結帳頁為準</p>
 <a href="https://docs.google.com/forms/d/e/1FAIpQLSflcnGmtVJgQOcNOP5yFSGkgJsEaDJg1ZWQokfay_C7DKJu1g/viewform" target="_blank" rel="noopener" style="display: inline-block; border: 2px solid #5FD98A; color: #5FD98A; font-size: 18px; font-weight: 700; padding: 14px 32px; border-radius: 10px; text-decoration: none">申請無卡分期</a>
-<p style="margin: 0; font-size: 16px; color: #A9C2B1">透過和潤分 6 期，每期約 USD 334，填完我們會用 LINE 聯絡你</p>
+<p style="margin: 0; font-size: 16px; color: #A9C2B1">透過和潤分 6 期，每期約 USD 250，填完我們會用 LINE 聯絡你</p>
 </div>
 </section>
 
